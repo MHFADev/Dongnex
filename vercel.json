@@ -1,0 +1,20 @@
+{
+  "functions": {
+    "pages/api/scrape/*.ts": {
+      "maxDuration": 30
+    },
+    "pages/api/**/*.ts": {
+      "maxDuration": 10
+    }
+  },
+  "crons": [
+    {
+      "path": "/api/scrape/anichin",
+      "schedule": "0 */6 * * *"
+    },
+    {
+      "path": "/api/scrape/donghub",
+      "schedule": "0 */6 * * *"
+    }
+  ]
+}

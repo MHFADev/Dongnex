@@ -1,0 +1,22 @@
+export const GENRES = [
+  'Action',
+  'Adventure',
+  'Comedy',
+  'Drama',
+  'Fantasy',
+  'Harem',
+  'Historical',
+  'Horror',
+  'Martial Arts',
+  'Mecha',
+  'Mystery',
+  'Romance',
+  'School',
+  'School Life',
+  'Sci-Fi',
+  'Slice of Life',
+  'Supernatural',
+  'Thriller',
+  'Wuxia',
+  'Xianxia'
+];
